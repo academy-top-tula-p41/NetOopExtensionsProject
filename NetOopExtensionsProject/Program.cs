@@ -71,7 +71,7 @@ RValue rValue3 = new RValue() { Value = 100 };
 Console.WriteLine(rValue1.Equals(rValue3));
 
 User user2 = new User("Poppy", 25);
-user2.Age = 22;
+//user2.Age = 22;
 
 (int index, int value) ArrayMin(int[] array)
 {
